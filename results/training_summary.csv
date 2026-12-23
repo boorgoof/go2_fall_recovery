@@ -1,0 +1,13 @@
+policy,seed,task,run_dir,iterations,num_envs,steps_per_env,env_steps,wall_time_s,final_mean_reward,final_standing,final_upright,final_action_std,final_invalid_rate
+priv,0,Getup-Go2-Priv,logs/rsl_rl/getup_go2_priv/2026-11-18_18-44-52_seed0,2500,4096,24,245760000,2110,23.364,0.82337,0.96399,0.053481,0
+priv,1,Getup-Go2-Priv,logs/rsl_rl/getup_go2_priv/2026-11-18_19-53-08_seed1,2500,4096,24,245760000,2178,23.961,0.85452,0.97037,0.049575,0.00021606
+priv,2,Getup-Go2-Priv,logs/rsl_rl/getup_go2_priv/2026-11-19_12-21-00_seed2,2500,4096,24,245760000,2115,23.711,0.84254,0.96687,0.051091,0.00013224
+sym,0,Getup-Go2-Sym,logs/rsl_rl/getup_go2_sym/2026-11-18_19-20-15_seed0,2500,4096,24,245760000,1961,23.354,0.83079,0.96223,0.054327,0
+sym,1,Getup-Go2-Sym,logs/rsl_rl/getup_go2_sym/2026-11-19_11-47-07_seed1,2500,4096,24,245760000,2019,23.638,0.83969,0.96998,0.05317,6.307e-05
+sym,2,Getup-Go2-Sym,logs/rsl_rl/getup_go2_sym/2026-11-19_12-56-27_seed2,2500,4096,24,245760000,1982,23.177,0.82564,0.96571,0.052733,0.00013224
+dr,0,Getup-Go2-DR,logs/rsl_rl/getup_go2_dr/2026-11-19_18-05-51_seed0,1500,4096,24,147456000,1720,20.283,0.7011,0.94215,0.064812,0.00021871
+dr,1,Getup-Go2-DR,logs/rsl_rl/getup_go2_dr/2026-11-19_19-04-06_seed1,1500,4096,24,147456000,1719,21.19,0.73536,0.95232,0.061274,0.00024618
+dr,2,Getup-Go2-DR,logs/rsl_rl/getup_go2_dr/2026-11-20_11-10-12_seed2,1500,4096,24,147456000,1992,20.016,0.70092,0.94387,0.063784,0.00018311
+dr_gentle,0,Getup-Go2-DRGentle,logs/rsl_rl/getup_go2_dr_gentle/2026-11-19_18-34-43_seed0,1500,4096,24,147456000,1751,11.383,0.0044446,0.9644,0.34988,0.00021871
+dr_gentle,1,Getup-Go2-DRGentle,logs/rsl_rl/getup_go2_dr_gentle/2026-11-19_19-32-57_seed1,1500,4096,24,147456000,1717,19.043,0.62147,0.95249,0.077486,0.00024618
+dr_gentle,2,Getup-Go2-DRGentle,logs/rsl_rl/getup_go2_dr_gentle/2026-11-20_11-43-40_seed2,1500,4096,24,147456000,1760,10.827,0.0032072,0.95625,0.36673,0.00018311

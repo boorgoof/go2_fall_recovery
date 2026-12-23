@@ -1,0 +1,9 @@
+{
+  "created_at": "2026-11-19T11:56:27.321380+00:00",
+  "library": "rsl_rl",
+  "metadata": {
+    "agent": "rsl_rl_cfg_entry_point"
+  },
+  "task": "Getup-Go2-Sym",
+  "version": 1
+}

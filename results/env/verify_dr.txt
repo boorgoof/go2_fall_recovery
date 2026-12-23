@@ -1,0 +1,8 @@
+[PASS] friction per robot: range [0.150, 0.999], mean 0.570 (target U(0.15, 1.0)), max spread inside one robot 0.0e+00
+[PASS] terrain friction = range minimum: terrain shapes [0.15000000596046448]
+[PASS] motor strength per robot: read-back / nominal in [0.601, 1.000] (target U(0.6, 1.0)), equal to the sampled factor on every joint
+[PASS] delay per robot: robots per delay 0..3: [243, 275, 241, 265]
+[PASS] delayed action reaches the joints: after steps with actions 0.01*k, the joints receive 0.01*(k - delay) (zeros before)
+[PASS] added base mass: nominal 6.921 kg, added [-1.00, 8.00] kg, mean 3.52 (target U(-1.0, 8.0))
+[PASS] reset resamples only the reset robots: reset robots changed: friction 1.00, mass 1.00, motors 1.00; other robots unchanged: True
+ALL PASS

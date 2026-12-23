@@ -1,0 +1,25 @@
+# Getup task definition. Written BEFORE any getup policy was trained; the numbers come from
+# results/env/standing_reference.json and the fallen-pose datasets (P3.1).
+episode_s: 6.0              # one episode = one attempt to get up, starting from a fallen pose
+control_hz: 50
+
+# A robot is STANDING at a step when all of these hold:
+standing:
+  base_height_min_m: 0.24   # standing reference 0.270 m (default joint targets, nominal gains);
+                            # highest settled fallen pose in any dataset 0.225 m
+  tilt_max_deg: 15.0        # angle between the base z axis and the vertical
+  feet_force_min_N: 1.0     # every one of the four feet in contact
+  base_speed_max_m_s: 0.3
+  base_ang_speed_max_rad_s: 0.5
+# SUCCESS = standing at every step of a window of hold_s, entirely inside the episode.
+# time to stand = start of the first such window.
+hold_s: 1.0
+
+# An episode is INVALID (counted as a failure and flagged) if the simulation leaves physical
+# ranges: NaN in the state, or the base higher than this (thrown in the air).
+invalid_base_height_m: 1.0
+
+datasets:
+  train: configs/fallen_poses_train.npz        # synthetic, the only poses used in training
+  test: configs/fallen_poses_test.npz          # synthetic, 200 belly + 200 back, held out
+  test_p2: configs/fallen_poses_p2.npz         # real falls of Project 2 policies, re-settled on flat ground

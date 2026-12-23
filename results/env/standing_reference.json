@@ -1,0 +1,39 @@
+{
+ "envs": 1024,
+ "authored_root_height": 0.4000000059604645,
+ "base_height_mean": 0.2701815664768219,
+ "base_height_min": 0.27018067240715027,
+ "base_height_max": 0.27018219232559204,
+ "tilt_deg_max": 0.14265252649784088,
+ "settled_share": 1.0,
+ "feet_force_min_N": 34.108665466308594,
+ "feet_in_contact_all_share": 1.0,
+ "default_joint_pos": [
+  0.10000000149011612,
+  0.800000011920929,
+  -1.5,
+  -0.10000000149011612,
+  0.800000011920929,
+  -1.5,
+  0.10000000149011612,
+  1.0,
+  -1.5,
+  -0.10000000149011612,
+  1.0,
+  -1.5
+ ],
+ "joint_names": [
+  "FL_hip_joint",
+  "FL_thigh_joint",
+  "FL_calf_joint",
+  "FR_hip_joint",
+  "FR_thigh_joint",
+  "FR_calf_joint",
+  "RL_hip_joint",
+  "RL_thigh_joint",
+  "RL_calf_joint",
+  "RR_hip_joint",
+  "RR_thigh_joint",
+  "RR_calf_joint"
+ ]
+}

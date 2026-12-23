@@ -1,0 +1,10 @@
+[PASS] no mass / CoM randomization: base mass 6.9210..6.9210 kg
+[PASS] added mass read back: base mass 6.921 -> 11.921 kg
+[PASS] feet normal force grows by added mass x g: 147.8 -> 194.4 N (expected +49.1 N)
+[PASS] friction 0.3 read back: {'friction of robot shapes': (0.30000001192092896, 0.30000001192092896), 'friction of static (terrain) shapes': (0.30000001192092896, 0.30000001192092896)}
+[PASS] friction 0.6 read back: {'friction of robot shapes': (0.6000000238418579, 0.6000000238418579), 'friction of static (terrain) shapes': (0.6000000238418579, 0.6000000238418579)}
+[PASS] motor effort parameters read back: saturation_effort, max_motor_effort = nominal x scale per environment; nominal max_motor_effort [23.7, 45.43]
+[PASS] lower torque limit -> lower standing height (+5 kg): base height x1.00: 0.237 m, x0.70: 0.237 m, x0.40: 0.237 m, x0.15: 0.078 m
+[PASS] applied torque within the scaled limit: max |tau| / nominal limit x1.00: 0.271, x0.70: 0.271, x0.40: 0.271, x0.15: 0.150
+[PASS] joint effort limit alone has no effect (known, not used): joint limit x0.15 -> base height 0.237 m vs 0.237 m nominal
+9/9 checks passed

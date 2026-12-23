@@ -1,0 +1,35 @@
+# Getup robustness benchmark. Written BEFORE any of the main (P3.3) policies was evaluated.
+# Pilot policies of docs/reward_log.md were evaluated only in the nominal condition.
+# One factor at a time; every policy runs the same poses (dataset order) in every condition.
+datasets: [test, p2]      # 400 held-out synthetic poses; 906 real falls of Project 2 policies
+conditions:
+  - {name: nominal,      factor: nominal,  level: 0,    overrides: {}}
+  # foot-ground friction (robot AND terrain shapes, maximum rule of Newton; training: 1.0)
+  - {name: friction_0.3, factor: friction, level: 0.3,  overrides: {friction: 0.3}}
+  - {name: friction_0.6, factor: friction, level: 0.6,  overrides: {friction: 0.6}}
+  # mass added to the base [kg] (training: base mass x 0.8-1.25, i.e. -1.4 .. +1.7 kg)
+  - {name: mass_2kg,     factor: mass,     level: 2.0,  overrides: {base_mass_add: 2.0}}
+  - {name: mass_5kg,     factor: mass,     level: 5.0,  overrides: {base_mass_add: 5.0}}
+  # joint torque limit, fraction of the motor's (weaker or worn motors, low battery)
+  - {name: torque_0.9,   factor: torque,   level: 0.9,  overrides: {torque_scale: 0.9}}
+  - {name: torque_0.8,   factor: torque,   level: 0.8,  overrides: {torque_scale: 0.8}}
+  - {name: torque_0.7,   factor: torque,   level: 0.7,  overrides: {torque_scale: 0.7}}
+  # action delay in control steps of 20 ms (training: none)
+  - {name: delay_1,      factor: delay,    level: 1,    overrides: {action_delay_steps: 1}}
+  - {name: delay_2,      factor: delay,    level: 2,    overrides: {action_delay_steps: 2}}
+# Stress extension, ADDED AFTER the seed-0 evaluation of the grid above showed it saturated
+# (2026-11-18, seed 0: success >= 0.991 in every condition, both variants, both datasets).
+# Same factors, harsher levels, chosen before any policy was evaluated on them; every table marks
+# these conditions with a dagger.  The grid above stays the pre-registered one.
+stress_conditions:
+  - {name: friction_0.15, factor: friction, level: 0.15, overrides: {friction: 0.15}}
+  - {name: friction_0.1,  factor: friction, level: 0.1,  overrides: {friction: 0.1}}
+  - {name: mass_8kg,      factor: mass,     level: 8.0,  overrides: {base_mass_add: 8.0}}
+  - {name: mass_12kg,     factor: mass,     level: 12.0, overrides: {base_mass_add: 12.0}}
+  - {name: torque_0.5,    factor: torque,   level: 0.5,  overrides: {torque_scale: 0.5}}
+  - {name: torque_0.4,    factor: torque,   level: 0.4,  overrides: {torque_scale: 0.4}}
+  - {name: delay_3,       factor: delay,    level: 3,    overrides: {action_delay_steps: 3}}
+  - {name: delay_4,       factor: delay,    level: 4,    overrides: {action_delay_steps: 4}}
+# Dropped from the plan: slopes (the getup task and its datasets are on flat ground only).
+# videos: pose ids chosen here, before looking at any result of the main policies
+videos: {dataset: test, pose_ids: [0, 1, 2, 3]}

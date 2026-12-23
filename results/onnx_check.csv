@@ -1,0 +1,13 @@
+policy,seed,checkpoint,onnx_input,observations,action_dim,action_abs_max,max_abs_diff_onnx_vs_torch_gpu,max_abs_diff_onnx_vs_torch_cpu,max_abs_diff_jit_vs_torch_cpu,torch_cpu_p50_us,torch_cpu_p95_us,onnxruntime_cpu_p50_us,onnxruntime_cpu_p95_us,torch,onnxruntime
+dr,0,results/policies/dr_seed0/model_3998.pt,"obs [1, 42]",9600,12,5.26626,3.09944e-06,9.53674e-07,0,34.6935,45.1804,9.892,11.5752,2.11.0+cu130,1.32.0
+dr,1,results/policies/dr_seed1/model_3998.pt,"obs [1, 42]",9600,12,6.2384,3.33786e-06,1.43051e-06,0,34.165,39.6768,10.139,11.6446,2.11.0+cu130,1.32.0
+dr,2,results/policies/dr_seed2/model_3998.pt,"obs [1, 42]",9600,12,7.74193,5.24521e-06,1.43051e-06,0,34.348,43.2082,10.039,12.8337,2.11.0+cu130,1.32.0
+dr_gentle,0,results/policies/dr_gentle_seed0/model_3998.pt,"obs [1, 42]",9600,12,5.69621,4.29153e-06,9.53674e-07,0,34.968,41.9815,10.037,13.4244,2.11.0+cu130,1.32.0
+dr_gentle,1,results/policies/dr_gentle_seed1/model_3998.pt,"obs [1, 42]",9600,12,5.68608,2.86102e-06,9.53674e-07,0,34.042,42.2045,10.28,13.4191,2.11.0+cu130,1.32.0
+dr_gentle,2,results/policies/dr_gentle_seed2/model_3998.pt,"obs [1, 42]",9600,12,6.13843,4.29153e-06,9.53674e-07,0,34.386,45.1117,10.273,14.5122,2.11.0+cu130,1.32.0
+priv,0,results/policies/priv_seed0/model_2499.pt,"obs [1, 42]",9600,12,5.28628,3.33786e-06,9.53674e-07,0,36.172,42.4564,10.439,15.2161,2.11.0+cu130,1.32.0
+priv,1,results/policies/priv_seed1/model_2499.pt,"obs [1, 42]",9600,12,6.33418,3.33786e-06,9.53674e-07,0,35.559,41.6818,9.749,10.2401,2.11.0+cu130,1.32.0
+priv,2,results/policies/priv_seed2/model_2499.pt,"obs [1, 42]",9600,12,6.99906,4.76837e-06,1.43051e-06,0,34.521,37.7232,9.923,10.1576,2.11.0+cu130,1.32.0
+sym,0,results/policies/sym_seed0/model_2499.pt,"obs [1, 42]",9600,12,6.60519,2.86102e-06,1.43051e-06,0,35.307,40.9362,10.3655,11.0695,2.11.0+cu130,1.32.0
+sym,1,results/policies/sym_seed1/model_2499.pt,"obs [1, 42]",9600,12,6.14478,3.33786e-06,1.43051e-06,0,34.6715,44.714,9.996,12.6682,2.11.0+cu130,1.32.0
+sym,2,results/policies/sym_seed2/model_2499.pt,"obs [1, 42]",9600,12,7.44455,3.33786e-06,9.53674e-07,0,34.15,41.2529,10.136,10.6651,2.11.0+cu130,1.32.0
